@@ -1,7 +1,7 @@
 # Comment installer Domoticz?
   
-## Etape 1: Installer raspbian
-1. Télécharger raspbian stretch lite: https://www.raspberrypi.org/downloads/raspbian/
+## Etape 1: Installer Raspbian
+1. Télécharger Raspbian Stretch Lite: https://www.raspberrypi.org/downloads/raspbian/
 2. Installer l’image sur microSD  
 MacOs:
 ```
