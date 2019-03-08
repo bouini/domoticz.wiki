@@ -1,6 +1,4 @@
-# Comment installer Domoticz?
-  
-## Etape 1: Installer Raspbian
+# Etape 1: Installer Raspbian
 1. Télécharger Raspbian Stretch Lite: https://www.raspberrypi.org/downloads/raspbian/
 2. Installer l’image sur microSD  
 MacOs:
@@ -26,7 +24,7 @@ network={
   
 La microSD est prête.
     
-## Etape 2: Configurer le Raspberry
+# Etape 2: Configurer le Raspberry
 1. Démarrer le Raspberry sur la microSD  
 Se connecter en SSH _(login: pi / password: raspberry)_
 
@@ -61,7 +59,7 @@ _note: les adresses IP 192.168.1.50 (celle du Raspberry) et 192.168.1.1 (celle d
 sudo reboot  
 ```
   
-## Etape 3: Installer Domoticz
+# Etape 3: Installer Domoticz
 1. Se connecter au Raspberry en SSH  
 Lancer la commande
 ```
@@ -73,7 +71,7 @@ http://192.168.1.50:8080/
 
 Et voilà!  
   
-## Etape 4 _(optionnel)_
+# Etape 4 _(optionnel)_
 1. Installer la library WiringPi
 ```
 sudo apt-get install wiringpi  
