@@ -46,7 +46,7 @@ sudo apt-get upgrade
 ```
 
 4. Configurer une IP fixe pour le WIFI
-Ajouter les lignes suivantes à la fin du fichier fichier `/etc/dhcpcd.conf`
+Ajouter les lignes suivantes à la fin du fichier `/etc/dhcpcd.conf`
 ```
 # wlan0 static ip  
 interface wlan0  
