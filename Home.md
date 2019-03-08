@@ -30,7 +30,7 @@ La microSD est prête.
 1. Démarrer le Raspberry sur la microSD  
 Se connecter en SSH _(login: pi / password: raspberry)_
 
-2. Faire la configuration initiale via l'utilitaire raspi-config  
+2. Faire la configuration initiale via l'utilitaire `raspi-config`  
 ```
 sudo raspi-config
 ```
@@ -46,7 +46,7 @@ sudo apt-get upgrade
 ```
 
 4. Configurer une IP fixe pour le WIFI
-Ajouter les lignes suivantes à la fin du fichier fichier /etc/dhcpcd.conf
+Ajouter les lignes suivantes à la fin du fichier fichier `/etc/dhcpcd.conf`
 ```
 # wlan0 static ip  
 interface wlan0  
