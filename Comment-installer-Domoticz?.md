@@ -1,6 +1,7 @@
 # Etape 1: Installer Raspbian
 1. Télécharger Raspbian Stretch Lite: https://www.raspberrypi.org/downloads/raspbian/
 2. Installer l’image sur microSD  
+  
 MacOs:
 ```
 diskutil list  
